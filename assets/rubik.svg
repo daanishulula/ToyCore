@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 140" fill="none">
+  <rect width="160" height="140" rx="8" fill="#F8FAFC"/>
+  <!-- Rubik's Cube 3D isometric -->
+  <g transform="translate(35, 18)">
+    <!-- Top Face (Yellow, White, Green tiles) -->
+    <!-- Tile 1 -->
+    <polygon points="45,10 60,18 45,26 30,18" fill="#FACC15" stroke="#0F172A" stroke-width="2"/>
+    <polygon points="60,18 75,26 60,34 45,26" fill="#FFFFFF" stroke="#0F172A" stroke-width="2"/>
+    <polygon points="75,26 90,34 75,42 60,34" fill="#22C55E" stroke="#0F172A" stroke-width="2"/>
+    <polygon points="30,18 45,26 30,34 15,26" fill="#FFFFFF" stroke="#0F172A" stroke-width="2"/>
+    <polygon points="45,26 60,34 45,42 30,34" fill="#FACC15" stroke="#0F172A" stroke-width="2"/>
+    <polygon points="60,34 75,42 60,50 45,42" fill="#FACC15" stroke="#0F172A" stroke-width="2"/>
+    <polygon points="15,26 30,34 15,42 0,34" fill="#22C55E" stroke="#0F172A" stroke-width="2"/>
+    <polygon points="30,34 45,42 30,50 15,42" fill="#FFFFFF" stroke="#0F172A" stroke-width="2"/>
+    <polygon points="45,42 60,50 45,58 30,50" fill="#22C55E" stroke="#0F172A" stroke-width="2"/>
+
+    <!-- Left Face (Blue & Red tiles) -->
+    <polygon points="0,34 15,42 15,58 0,50" fill="#2563EB" stroke="#0F172A" stroke-width="2"/>
+    <polygon points="15,42 30,50 30,66 15,58" fill="#EF4444" stroke="#0F172A" stroke-width="2"/>
+    <polygon points="30,50 45,58 45,74 30,66" fill="#2563EB" stroke="#0F172A" stroke-width="2"/>
+    <polygon points="0,50 15,58 15,74 0,66" fill="#EF4444" stroke="#0F172A" stroke-width="2"/>
+    <polygon points="15,58 30,66 30,82 15,74" fill="#2563EB" stroke="#0F172A" stroke-width="2"/>
+    <polygon points="30,66 45,74 45,90 30,82" fill="#EF4444" stroke="#0F172A" stroke-width="2"/>
+    <polygon points="0,66 15,74 15,90 0,82" fill="#2563EB" stroke="#0F172A" stroke-width="2"/>
+    <polygon points="15,74 30,82 30,98 15,90" fill="#EF4444" stroke="#0F172A" stroke-width="2"/>
+    <polygon points="30,82 45,90 45,106 30,98" fill="#2563EB" stroke="#0F172A" stroke-width="2"/>
+
+    <!-- Right Face (Orange & Green tiles) -->
+    <polygon points="45,58 60,50 60,66 45,74" fill="#F97316" stroke="#0F172A" stroke-width="2"/>
+    <polygon points="60,50 75,42 75,58 60,66" fill="#F97316" stroke="#0F172A" stroke-width="2"/>
+    <polygon points="75,42 90,34 90,50 75,58" fill="#F97316" stroke="#0F172A" stroke-width="2"/>
+    <polygon points="45,74 60,66 60,82 45,90" fill="#F97316" stroke="#0F172A" stroke-width="2"/>
+    <polygon points="60,66 75,58 75,74 60,82" fill="#22C55E" stroke="#0F172A" stroke-width="2"/>
+    <polygon points="75,58 90,50 90,66 75,74" fill="#F97316" stroke="#0F172A" stroke-width="2"/>
+    <polygon points="45,90 60,82 60,98 45,106" fill="#22C55E" stroke="#0F172A" stroke-width="2"/>
+    <polygon points="60,82 75,74 75,90 60,98" fill="#F97316" stroke="#0F172A" stroke-width="2"/>
+    <polygon points="75,74 90,66 90,82 75,90" fill="#22C55E" stroke="#0F172A" stroke-width="2"/>
+  </g>
+</svg>

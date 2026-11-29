@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-labelledby="judul keterangan">
+  <title id="judul">Foto produk belum tersedia</title>
+  <desc id="keterangan">Tempat foto netral agar gambar produk lain tidak tertukar.</desc>
+  <rect width="480" height="360" rx="24" fill="#f1f5f9"/>
+  <rect x="176" y="82" width="128" height="100" rx="14" fill="none" stroke="#94a3b8" stroke-width="10"/>
+  <circle cx="215" cy="116" r="11" fill="#94a3b8"/>
+  <path d="m185 168 36-33 23 22 18-17 33 28" fill="none" stroke="#94a3b8" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="240" y="235" text-anchor="middle" fill="#475569" font-family="Arial, sans-serif" font-size="20" font-weight="700">Foto produk belum tersedia</text>
+  <text x="240" y="265" text-anchor="middle" fill="#64748b" font-family="Arial, sans-serif" font-size="15">Tambahkan foto yang sesuai dengan nama barang</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 140" fill="none">
+  <rect width="160" height="140" rx="8" fill="#F8FAFC"/>
+  <!-- Orange car behind -->
+  <g transform="translate(45, 25)">
+    <path d="M5 28C8 18 18 10 32 8L55 8C70 8 80 16 85 24L90 32H0L5 28Z" fill="#EA580C"/>
+    <path d="M28 10L35 18H62L68 10H28Z" fill="#1E293B"/>
+    <circle cx="18" cy="34" r="8" fill="#0F172A"/>
+    <circle cx="75" cy="34" r="8" fill="#0F172A"/>
+  </g>
+  <!-- White supercar in front -->
+  <g transform="translate(18, 45)">
+    <path d="M10 40C15 22 30 12 55 10L80 10C100 12 110 24 118 36L124 48C125 54 120 58 114 58H10C6 58 4 52 6 46L10 40Z" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+    <path d="M45 14L55 26H88L98 14H45Z" fill="#0F172A"/>
+    <path d="M20 44L40 32L65 32L60 48H18L20 44Z" fill="#EF4444"/>
+    <line x1="68" y1="20" x2="72" y2="48" stroke="#000" stroke-width="2"/>
+    <circle cx="32" cy="54" r="12" fill="#0F172A"/>
+    <circle cx="32" cy="54" r="6" fill="#94A3B8"/>
+    <circle cx="102" cy="54" r="12" fill="#0F172A"/>
+    <circle cx="102" cy="54" r="6" fill="#94A3B8"/>
+    <rect x="4" y="32" width="10" height="4" rx="2" fill="#0F172A"/>
+  </g>
+</svg>
