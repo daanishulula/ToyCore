@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Koleksi Diecast Mobil - ToyCore (Murni HTML & CSS)</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="navbar__container">
+      <a href="index.html" class="navbar__brand">
+        <div class="navbar__logo-box">
+          <img src="assets/logo.svg" alt="ToyCore Logo">
+        </div>
+        <span>ToyCore</span>
+      </a>
+
+      <nav class="navbar__nav">
+        <ul class="navbar__links">
+          <li><a href="index.html" class="navbar__link">Beranda</a></li>
+          <li><a href="katalog.html" class="navbar__link navbar__link--active">Katalog</a></li>
+        </ul>
+        <button type="button" class="btn-login">LOGIN</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="app-container">
+
+    <!-- HEADER HALAMAN -->
+    <header class="catalog-page-header">
+      <h1 class="catalog-page-header__title">Katalog Produk - Diecast Mobil</h1>
+      <p class="catalog-page-header__subtitle">Koleksi miniatur mobil diecast premium dan monster truck balap</p>
+    </header>
+
+    <div class="catalog-status-badge">
+      <span>🚗 Kategori: <strong>Diecast Mobil (3 Mainan)</strong></span>
+      <a href="katalog.html">← Tampilkan Semua Kategori</a>
+    </div>
+
+    <!-- TOOLBAR SEARCH & KATEGORI -->
+    <section class="catalog-toolbar">
+      <form action="katalog-search.html" method="GET" class="search-form">
+        <div class="search-input-box">
+          <span class="search-input-box__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </span>
+          <input type="text" name="q" class="search-input-box__input" placeholder="Cari Mobil Diecast...">
+          <button type="submit" class="search-submit-btn">Cari</button>
+        </div>
+      </form>
+
+      <!-- DROPDOWN KATEGORI -->
+      <details class="category-dropdown">
+        <summary class="category-dropdown__summary">
+          <span>Diecast Mobil</span>
+          <span class="category-dropdown__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </span>
+        </summary>
+        <div class="category-dropdown__menu">
+          <a href="katalog.html" class="category-dropdown__item">Semua Kategori</a>
+          <a href="katalog.html?cat=lego" class="category-dropdown__item">Lego</a>
+          <a href="katalog.html?cat=diecast" class="category-dropdown__item category-dropdown__item--active">Diecast Mobil (Aktif)</a>
+          <a href="katalog.html?cat=puzzle" class="category-dropdown__item">Edukasi &amp; Puzzle</a>
+          <a href="katalog.html?cat=boneka" class="category-dropdown__item">Boneka</a>
+        </div>
+      </details>
+    </section>
+
+    <!-- GRID DIECAST MOBIL -->
+    <section class="catalog-grid-layout">
+      <div class="catalog-row">
+        <div class="catalog-row__items" style="grid-template-columns: repeat(3, 1fr); max-width: calc((100% - 64px) * 3 / 5 + 32px);">
+
+          <!-- 1. Koleksi Diecast Mobil -->
+          <article class="product-card">
+            <div class="product-card__image-container">
+              <img src="assets/products/diecast-huracan.webp" alt="Mobil Lamborghini diecast" class="product-card__image">
+            </div>
+            <div class="product-card__info">
+              <h3 class="product-card__title">Koleksi Diecast Mobil</h3>
+              <span class="product-card__category">Diecast Mobil</span>
+              <span class="product-card__price">Rp 120.000</span>
+            </div>
+          </article>
+
+          <!-- 2. Hot Wheels Monster Truck -->
+          <article class="product-card">
+            <span class="product-card__badge">Baru</span>
+            <div class="product-card__image-container">
+              <img src="assets/products/hotwheels-monster-truck.png" alt="Hot Wheels Bigfoot Monster Truck" class="product-card__image">
+            </div>
+            <div class="product-card__info">
+              <h3 class="product-card__title">Hot Wheels Monster Truck</h3>
+              <span class="product-card__category">Diecast Mobil</span>
+              <span class="product-card__price">Rp 95.000</span>
+            </div>
+          </article>
+
+          <!-- 3. Diecast Lamborghini -->
+          <article class="product-card">
+            <span class="product-card__badge">Hot</span>
+            <div class="product-card__image-container">
+              <img src="assets/products/diecast-huracan.webp" alt="Diecast Lamborghini Huracán" class="product-card__image">
+            </div>
+            <div class="product-card__info">
+              <h3 class="product-card__title">Diecast Lamborghini</h3>
+              <span class="product-card__category">Diecast Mobil</span>
+              <span class="product-card__price">Rp 150.000</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+</body>
+</html>

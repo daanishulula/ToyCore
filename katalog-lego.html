@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Koleksi Lego - ToyCore (Murni HTML & CSS)</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="navbar__container">
+      <a href="index.html" class="navbar__brand">
+        <div class="navbar__logo-box">
+          <img src="assets/logo.svg" alt="ToyCore Logo">
+        </div>
+        <span>ToyCore</span>
+      </a>
+
+      <nav class="navbar__nav">
+        <ul class="navbar__links">
+          <li><a href="index.html" class="navbar__link">Beranda</a></li>
+          <li><a href="katalog.html" class="navbar__link navbar__link--active">Katalog</a></li>
+        </ul>
+        <button type="button" class="btn-login">LOGIN</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="app-container">
+
+    <!-- HEADER HALAMAN -->
+    <header class="catalog-page-header">
+      <h1 class="catalog-page-header__title">Katalog Produk - Kategori Lego</h1>
+      <p class="catalog-page-header__subtitle">Menampilkan koleksi mainan balok susun Lego terbaik dari ToyCore</p>
+    </header>
+
+    <div class="catalog-status-badge">
+      <span>🧱 Kategori: <strong>Lego (5 Mainan)</strong></span>
+      <a href="katalog.html">← Tampilkan Semua Kategori</a>
+    </div>
+
+    <!-- TOOLBAR SEARCH & KATEGORI -->
+    <section class="catalog-toolbar">
+      <form action="katalog-search.html" method="GET" class="search-form">
+        <div class="search-input-box">
+          <span class="search-input-box__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </span>
+          <input type="text" name="q" class="search-input-box__input" placeholder="Cari Produk Lego...">
+          <button type="submit" class="search-submit-btn">Cari</button>
+        </div>
+      </form>
+
+      <!-- DROPDOWN KATEGORI (Murni HTML) -->
+      <details class="category-dropdown">
+        <summary class="category-dropdown__summary">
+          <span>Lego</span>
+          <span class="category-dropdown__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </span>
+        </summary>
+        <div class="category-dropdown__menu">
+          <a href="katalog.html" class="category-dropdown__item">Semua Kategori</a>
+          <a href="katalog.html?cat=lego" class="category-dropdown__item category-dropdown__item--active">Lego (Aktif)</a>
+          <a href="katalog.html?cat=diecast" class="category-dropdown__item">Diecast Mobil</a>
+          <a href="katalog.html?cat=puzzle" class="category-dropdown__item">Edukasi &amp; Puzzle</a>
+          <a href="katalog.html?cat=boneka" class="category-dropdown__item">Boneka</a>
+        </div>
+      </details>
+    </section>
+
+    <!-- GRID MAINAN KHUSUS LEGO -->
+    <section class="catalog-grid-layout">
+      <div class="catalog-row">
+        <div class="catalog-row__items catalog-row__items--full">
+
+          <!-- 1. Lego Piala Dunia -->
+          <article class="product-card">
+            <div class="product-card__image-container">
+              <img src="assets/products/lego-worldcup.webp" alt="LEGO FIFA World Cup Trophy" class="product-card__image">
+            </div>
+            <div class="product-card__info">
+              <h3 class="product-card__title">Lego Edisi Piala Dunia</h3>
+              <span class="product-card__category">Lego</span>
+              <span class="product-card__price">Rp 6.300.000</span>
+            </div>
+          </article>
+
+          <!-- 2. Lego Harry Potter -->
+          <article class="product-card">
+            <div class="product-card__image-container">
+              <img src="assets/products/lego-hogwarts.jpg" alt="LEGO Harry Potter Hogwarts Castle" class="product-card__image">
+            </div>
+            <div class="product-card__info">
+              <h3 class="product-card__title">Lego Harry Potter</h3>
+              <span class="product-card__category">Lego</span>
+              <span class="product-card__price">Rp 3.500.000</span>
+            </div>
+          </article>
+
+          <!-- 3. Lego Mario Super Bros -->
+          <article class="product-card">
+            <div class="product-card__image-container">
+              <img src="assets/products/lego-mario.jpg" alt="LEGO Super Mario" class="product-card__image">
+            </div>
+            <div class="product-card__info">
+              <h3 class="product-card__title">Lego Mario Super Bros</h3>
+              <span class="product-card__category">Lego</span>
+              <span class="product-card__price">Rp 1.500.000</span>
+            </div>
+          </article>
+
+          <!-- 4. Lego Star Wars -->
+          <article class="product-card">
+            <span class="product-card__badge">Eksklusif</span>
+            <div class="product-card__image-container">
+              <img src="assets/products/lego-starwars-millennium-falcon.webp" alt="LEGO Star Wars Millennium Falcon" class="product-card__image">
+            </div>
+            <div class="product-card__info">
+              <h3 class="product-card__title">Lego Star Wars</h3>
+              <span class="product-card__category">Lego</span>
+              <span class="product-card__price">Rp 2.800.000</span>
+            </div>
+          </article>
+
+          <!-- 5. Lego Mecha Robot -->
+          <article class="product-card">
+            <span class="product-card__badge">Unggulan</span>
+            <div class="product-card__image-container">
+              <img src="assets/products/lego-mecha-robot.webp" alt="LEGO mecha robot" class="product-card__image">
+            </div>
+            <div class="product-card__info">
+              <h3 class="product-card__title">Lego Mecha Robot</h3>
+              <span class="product-card__category">Lego</span>
+              <span class="product-card__price">Rp 300.000</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+</body>
+</html>

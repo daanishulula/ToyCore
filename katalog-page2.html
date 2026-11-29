@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mainan Tambahan Baru - ToyCore (Halaman 2)</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="navbar__container">
+      <a href="index.html" class="navbar__brand">
+        <div class="navbar__logo-box">
+          <img src="assets/logo.svg" alt="ToyCore Logo">
+        </div>
+        <span>ToyCore</span>
+      </a>
+
+      <nav class="navbar__nav">
+        <ul class="navbar__links">
+          <li><a href="index.html" class="navbar__link">Beranda</a></li>
+          <li><a href="katalog.html" class="navbar__link navbar__link--active">Katalog</a></li>
+        </ul>
+        <button type="button" class="btn-login">LOGIN</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="app-container">
+
+    <!-- HEADER & STATUS MAINAN TAMBAHAN -->
+    <header class="catalog-page-header">
+      <h1 class="catalog-page-header__title">Katalog Produk - Mainan Tambahan</h1>
+      <p class="catalog-page-header__subtitle">Koleksi mainan baru yang berhasil ditampilkan setelah memencet tombol panah biru</p>
+    </header>
+
+    <div class="catalog-status-badge">
+      <span>✨ <strong>8 Mainan Baru Ditambahkan</strong></span>
+      <a href="katalog.html">← Kembali ke Koleksi Utama (Halaman 1)</a>
+    </div>
+
+    <!-- TOOLBAR SEARCH & KATEGORI -->
+    <section class="catalog-toolbar">
+      <form action="katalog-search.html" method="GET" class="search-form">
+        <div class="search-input-box">
+          <span class="search-input-box__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </span>
+          <input type="text" name="q" class="search-input-box__input" placeholder="Cari Produk">
+          <button type="submit" class="search-submit-btn">Cari</button>
+        </div>
+      </form>
+
+      <details class="category-dropdown">
+        <summary class="category-dropdown__summary">
+          <span>Kategori</span>
+          <span class="category-dropdown__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </span>
+        </summary>
+        <div class="category-dropdown__menu">
+          <a href="katalog.html" class="category-dropdown__item">
+            <span>Semua Kategori</span>
+            <span class="category-dropdown__count">15</span>
+          </a>
+          <a href="katalog.html?cat=lego" class="category-dropdown__item">
+            <span>Lego</span>
+            <span class="category-dropdown__count">5</span>
+          </a>
+          <a href="katalog.html?cat=diecast" class="category-dropdown__item">
+            <span>Diecast Mobil</span>
+            <span class="category-dropdown__count">3</span>
+          </a>
+          <a href="katalog.html?cat=puzzle" class="category-dropdown__item">
+            <span>Edukasi &amp; Puzzle</span>
+            <span class="category-dropdown__count">3</span>
+          </a>
+          <a href="katalog.html?cat=boneka" class="category-dropdown__item">
+            <span>Boneka</span>
+            <span class="category-dropdown__count">4</span>
+          </a>
+        </div>
+      </details>
+    </section>
+
+    <!-- GRID MAINAN TAMBAHAN (BARIS 1 & BARIS 2) -->
+    <section class="catalog-grid-layout">
+      
+      <!-- Baris 1: 5 Mainan Tambahan -->
+      <div class="catalog-row">
+        <div class="catalog-row__items">
+
+          <!-- Tambahan 1: Hot Wheels Monster Truck -->
+          <article class="product-card">
+            <span class="product-card__badge">Baru</span>
+            <div class="product-card__image-container">
+              <img src="assets/products/hotwheels-monster-truck.png" alt="Hot Wheels Bigfoot Monster Truck" class="product-card__image">
+            </div>
+            <div class="product-card__info">
+              <h3 class="product-card__title">Hot Wheels Monster Truck</h3>
+              <span class="product-card__category">Diecast Mobil</span>
+              <span class="product-card__price">Rp 95.000</span>
+            </div>
+          </article>
+
+          <!-- Tambahan 2: Rubik's Cube Speedcube -->
+          <article class="product-card">
+            <span class="product-card__badge">Populer</span>
+            <div class="product-card__image-container">
+              <img src="assets/products/rubik-speedcube.webp" alt="Rubik's Cube 3x3 Speedcube" class="product-card__image">
+            </div>
+            <div class="product-card__info">
+              <h3 class="product-card__title">Rubik's Cube 3x3</h3>
+              <span class="product-card__category">Edukasi &amp; Puzzle</span>
+              <span class="product-card__price">Rp 45.000</span>
+            </div>
+          </article>
+
+          <!-- Tambahan 3: Lego Star Wars Millennium Falcon -->
+          <article class="product-card">
+            <span class="product-card__badge">Eksklusif</span>
+            <div class="product-card__image-container">
+              <img src="assets/products/lego-starwars-millennium-falcon.webp" alt="LEGO Star Wars Millennium Falcon" class="product-card__image">
+            </div>
+            <div class="product-card__info">
+              <h3 class="product-card__title">Lego Star Wars</h3>
+              <span class="product-card__category">Lego</span>
+              <span class="product-card__price">Rp 2.800.000</span>
+            </div>
+          </article>
+
+          <!-- Tambahan 4: Boneka Panda Raksasa -->
+          <article class="product-card">
+            <span class="product-card__badge">Lucu</span>
+            <div class="product-card__image-container">
+              <img src="assets/products/boneka-panda.webp" alt="Boneka panda" class="product-card__image">
+            </div>
+            <div class="product-card__info">
+              <h3 class="product-card__title">Boneka Panda Raksasa</h3>
+              <span class="product-card__category">Boneka</span>
+              <span class="product-card__price">Rp 180.000</span>
+            </div>
+          </article>
+
+          <!-- Tambahan 5: Action Figure Batman -->
+          <article class="product-card">
+            <span class="product-card__badge">Baru</span>
+            <div class="product-card__image-container">
+              <img src="assets/products/action-batman.webp" alt="Action Figure Batman Dark Knight" class="product-card__image">
+            </div>
+            <div class="product-card__info">
+              <h3 class="product-card__title">Action Figure Batman</h3>
+              <span class="product-card__category">Action Figure</span>
+              <span class="product-card__price">Rp 650.000</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+      <!-- Baris 2: 3 Mainan Tambahan + TOMBOL PANAH BIRU (KEMBALI) -->
+      <div class="catalog-row">
+        <div class="catalog-row__items" style="grid-template-columns: repeat(3, 1fr); max-width: calc((100% - 64px) * 3 / 5 + 32px);">
+
+          <!-- Tambahan 6: Diecast Lamborghini -->
+          <article class="product-card">
+            <div class="product-card__image-container">
+              <img src="assets/products/diecast-huracan.webp" alt="Diecast Lamborghini Huracán" class="product-card__image">
+            </div>
+            <div class="product-card__info">
+              <h3 class="product-card__title">Diecast Lamborghini</h3>
+              <span class="product-card__category">Diecast Mobil</span>
+              <span class="product-card__price">Rp 150.000</span>
+            </div>
+          </article>
+
+          <!-- Tambahan 7: Lego Mecha Robot -->
+          <article class="product-card">
+            <div class="product-card__image-container">
+              <img src="assets/products/lego-mecha-robot.webp" alt="LEGO mecha robot" class="product-card__image">
+            </div>
+            <div class="product-card__info">
+              <h3 class="product-card__title">Lego Mecha Robot</h3>
+              <span class="product-card__category">Lego</span>
+              <span class="product-card__price">Rp 300.000</span>
+            </div>
+          </article>
+
+          <!-- Tambahan 8: Wooden Shape Puzzle -->
+          <article class="product-card">
+            <div class="product-card__image-container">
+              <img src="assets/products/wooden-shape-puzzle.webp" alt="Wooden shape puzzle" class="product-card__image">
+            </div>
+            <div class="product-card__info">
+              <h3 class="product-card__title">Wooden Shape Puzzle</h3>
+              <span class="product-card__category">Edukasi &amp; Puzzle</span>
+              <span class="product-card__price">Rp 25.000</span>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Tombol Panah Biru Menuju Koleksi Utama (Halaman 1) -->
+        <a href="katalog.html" class="btn-arrow-next btn-arrow-next--blue" title="Kembali ke Koleksi Utama (Halaman 1)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="19" y1="12" x2="5" y2="12"></line>
+            <polyline points="12 19 5 12 12 5"></polyline>
+          </svg>
+        </a>
+      </div>
+
+    </section>
+
+  </main>
+
+</body>
+</html>

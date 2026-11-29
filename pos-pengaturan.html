@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pengaturan - ToyCore POS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="pos-style.css?v=20261127">
+</head>
+<body>
+<div class="wadah-aplikasi">
+  <aside class="bilah-sisi">
+    <div class="bagian-atas-sisi">
+      <div class="logo-pos"><div class="ikon-logo-pos"><img src="assets/logo.svg" alt="Logo ToyCore"></div><div class="teks-logo-pos"><h2>ToyCore</h2><p>Toy Store POS</p></div></div>
+      <nav aria-label="Menu utama"><ul class="daftar-menu">
+        <li><a href="pos-dashboard.html" class="tombol-menu"><svg class="ikon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><path d="M9 22V12h6v10"></path></svg><span>Dashboard</span></a></li>
+        <li><a href="pos-kasir.html" class="tombol-menu"><svg class="ikon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"></rect><path d="M7 8h10M7 12h10M8 16h2m4 0h2"></path></svg><span>Kasir</span></a></li>
+        <li><a href="pos-produk.html" class="tombol-menu"><svg class="ikon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><path d="m3.3 7 8.7 5 8.7-5M12 22V12"></path></svg><span>Produk</span></a></li>
+        <li><a href="pos-riwayat.html" class="tombol-menu"><svg class="ikon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg><span>Data Transaksi</span></a></li>
+        <li><a href="pos-laporan.html" class="tombol-menu"><svg class="ikon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 20v-6M10 20V4m6 16v-9m6 9V8"></path></svg><span>Laporan Penjualan</span></a></li>
+      </ul></nav>
+    </div>
+    <div class="bagian-bawah-sisi"><a href="pos-pengaturan.html" class="tombol-menu tombol-menu--aktif" aria-current="page"><svg class="ikon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33h-.08A1.65 1.65 0 0 0 14 21.78V22a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51h-.08a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82v-.08A1.65 1.65 0 0 0 3.09 15H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1v-.08a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9A1.65 1.65 0 0 0 10 4.09V4a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h.08a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l.06.06a1.65 1.65 0 0 0 .33 1.82V10a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg><span>Pengaturan</span></a></div>
+  </aside>
+  <div class="area-konten">
+    <header class="bilah-atas">
+      <label class="pencarian-atas" for="pencarian-umum-pengaturan"><svg class="ikon-pencarian-pos" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg><input id="pencarian-umum-pengaturan" type="search" placeholder="Cari produk, transaksi, atau kode..." aria-label="Pencarian umum"></label>
+      <div class="profil-atas"><div class="info-pengguna"><div class="foto-profil avatar-user-pos">U</div><div class="nama-pengguna"><h4 class="nama-user-pos">USER</h4><p class="role-user-pos">Kasir</p></div></div></div>
+    </header>
+    <main class="isi-halaman halaman-pengaturan">
+      <div class="tajuk-halaman"><h1 class="judul-utama">Pengaturan</h1><p class="subjudul-utama">Kelola informasi toko dan preferensi mainan</p></div>
+      <div class="tab-pengaturan" role="tablist" aria-label="Jenis pengaturan">
+        <button type="button" class="tab-pengaturan--aktif" id="tab-toko" role="tab" aria-selected="true" aria-controls="panel-toko" data-tab="toko">Informasi toko</button>
+        <button type="button" id="tab-akun" role="tab" aria-selected="false" aria-controls="panel-akun" data-tab="akun">Akun</button>
+        <button type="button" id="tab-preferensi" role="tab" aria-selected="false" aria-controls="panel-preferensi" data-tab="preferensi">Preferensi</button>
+      </div>
+      <section class="panel-pengaturan" id="panel-toko" role="tabpanel" aria-labelledby="tab-toko">
+        <form id="form-informasi-toko" class="form-pengaturan">
+          <label class="kolom-pengaturan" for="nama-toko">Nama toko<input type="text" id="nama-toko" required></label>
+          <label class="kolom-pengaturan" for="alamat-toko">Alamat<input type="text" id="alamat-toko"></label>
+          <label class="kolom-pengaturan" for="telepon-toko">No. Telepon<input type="tel" id="telepon-toko"></label>
+          <label class="kolom-pengaturan" for="email-toko">Email<input type="email" id="email-toko"></label>
+          <p class="status-pengaturan" id="status-toko" role="status" aria-live="polite"></p>
+          <button type="submit" class="tombol-simpan-pengaturan">Simpan Perubahan</button>
+        </form>
+      </section>
+      <section class="panel-pengaturan" id="panel-akun" role="tabpanel" aria-labelledby="tab-akun" hidden>
+        <form id="form-akun" class="form-akun-pengaturan">
+          <div class="area-foto-akun">
+            <div class="pratinjau-foto-akun"><svg id="ikon-foto-default" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#e2e8f0"></circle><circle cx="32" cy="24" r="11" fill="#fff"></circle><path d="M12 54c2-11 10-17 20-17s18 6 20 17" fill="#fff"></path></svg><img id="gambar-foto-akun" alt="Foto profil akun" hidden></div>
+            <label class="tombol-ganti-foto" for="pilih-foto-akun" title="Pilih foto profil">✎</label>
+            <input type="file" id="pilih-foto-akun" accept="image/*" hidden><p>Foto profil</p>
+          </div>
+          <div class="kolom-form-akun">
+            <label class="kolom-pengaturan" for="nama-lengkap-akun">Nama Lengkap<input type="text" id="nama-lengkap-akun" required></label>
+            <label class="kolom-pengaturan" for="nama-pengguna-akun">User<input type="text" id="nama-pengguna-akun" required></label>
+            <label class="kolom-pengaturan" for="email-akun">Email<input type="email" id="email-akun"></label>
+            <label class="kolom-pengaturan" for="role-akun">Role<select id="role-akun"><option value="Kasir">Kasir</option><option value="Owner/Admin">Owner/Admin</option></select></label>
+          </div>
+          <p class="status-pengaturan status-akun" id="status-akun" role="status" aria-live="polite"></p>
+          <button type="submit" class="tombol-simpan-pengaturan tombol-simpan-akun">Simpan Perubahan</button>
+        </form>
+      </section>
+      <section class="panel-pengaturan panel-preferensi" id="panel-preferensi" role="tabpanel" aria-labelledby="tab-preferensi" hidden>
+        <form id="form-preferensi" class="form-pengaturan">
+          <label class="kolom-pengaturan kolom-bahasa" for="bahasa-pengaturan">Bahasa<select id="bahasa-pengaturan"><option value="id">Bahasa Indonesia</option><option value="en">English</option></select></label>
+          <label class="baris-konfirmasi-keluar" for="konfirmasi-sebelum-keluar"><span><strong>Konfirmasi Sebelum Keluar</strong><small>Tampilkan konfirmasi saat ingin keluar</small></span><input type="checkbox" id="konfirmasi-sebelum-keluar" class="saklar-konfirmasi"></label>
+          <p class="status-pengaturan" id="status-preferensi" role="status" aria-live="polite"></p>
+          <button type="submit" class="tombol-simpan-pengaturan">Simpan dan Keluar</button>
+        </form>
+      </section>
+      <div class="aksi-keluar-pengaturan"><button type="button" class="tombol-keluar-produk" id="tombol-keluar-pengaturan">Keluar</button></div>
+    </main>
+    <footer class="kaki-pos"><div><strong>ToyCore © 2026</strong> | Toy Store Cashier System</div><div><a href="#">Help</a> | <a href="#">Contact</a></div></footer>
+  </div>
+</div>
+<script src="pos-user.js?v=20261127-fix1-fix1"></script>
+<script src="pos-pengaturan.js?v=20261127"></script>
+</body>
+</html>

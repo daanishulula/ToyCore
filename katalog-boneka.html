@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Koleksi Boneka - ToyCore (Murni HTML & CSS)</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="navbar__container">
+      <a href="index.html" class="navbar__brand">
+        <div class="navbar__logo-box">
+          <img src="assets/logo.svg" alt="ToyCore Logo">
+        </div>
+        <span>ToyCore</span>
+      </a>
+
+      <nav class="navbar__nav">
+        <ul class="navbar__links">
+          <li><a href="index.html" class="navbar__link">Beranda</a></li>
+          <li><a href="katalog.html" class="navbar__link navbar__link--active">Katalog</a></li>
+        </ul>
+        <button type="button" class="btn-login">LOGIN</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="app-container">
+
+    <header class="catalog-page-header">
+      <h1 class="catalog-page-header__title">Katalog Produk - Boneka Lucu</h1>
+      <p class="catalog-page-header__subtitle">Koleksi boneka empuk, beruang menggemaskan, dan karakter favorit anak</p>
+    </header>
+
+    <div class="catalog-status-badge">
+      <span>🧸 Kategori: <strong>Boneka (4 Mainan)</strong></span>
+      <a href="katalog.html">← Tampilkan Semua Kategori</a>
+    </div>
+
+    <!-- TOOLBAR SEARCH & KATEGORI -->
+    <section class="catalog-toolbar">
+      <form action="katalog-search.html" method="GET" class="search-form">
+        <div class="search-input-box">
+          <span class="search-input-box__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </span>
+          <input type="text" name="q" class="search-input-box__input" placeholder="Cari Boneka Lucu...">
+          <button type="submit" class="search-submit-btn">Cari</button>
+        </div>
+      </form>
+
+      <details class="category-dropdown">
+        <summary class="category-dropdown__summary">
+          <span>Boneka</span>
+          <span class="category-dropdown__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </span>
+        </summary>
+        <div class="category-dropdown__menu">
+          <a href="katalog.html" class="category-dropdown__item">Semua Kategori</a>
+          <a href="katalog.html?cat=lego" class="category-dropdown__item">Lego</a>
+          <a href="katalog.html?cat=diecast" class="category-dropdown__item">Diecast Mobil</a>
+          <a href="katalog.html?cat=puzzle" class="category-dropdown__item">Edukasi &amp; Puzzle</a>
+          <a href="katalog.html?cat=boneka" class="category-dropdown__item category-dropdown__item--active">Boneka (Aktif)</a>
+        </div>
+      </details>
+    </section>
+
+    <!-- GRID BONEKA -->
+    <section class="catalog-grid-layout">
+      <div class="catalog-row">
+        <div class="catalog-row__items" style="grid-template-columns: repeat(4, 1fr); max-width: calc((100% - 64px) * 4 / 5 + 48px);">
+
+          <!-- 1. Boneka Stitch -->
+          <article class="product-card">
+            <div class="product-card__image-container">
+              <img src="assets/products/boneka-stitch.jpg" alt="Boneka Stitch" class="product-card__image">
+            </div>
+            <div class="product-card__info">
+              <h3 class="product-card__title">Boneka Stitch</h3>
+              <span class="product-card__category">Boneka</span>
+              <span class="product-card__price">Rp 1.500.000</span>
+            </div>
+          </article>
+
+          <!-- 2. Boneka Madong (Bebek) -->
+          <article class="product-card">
+            <div class="product-card__image-container">
+              <img src="assets/products/foto-belum-tersedia.svg" alt="Foto Boneka Madong belum tersedia" class="product-card__image">
+            </div>
+            <div class="product-card__info">
+              <h3 class="product-card__title">Boneka Madong</h3>
+              <span class="product-card__category">Boneka</span>
+              <span class="product-card__price">Rp 85.000</span>
+            </div>
+          </article>
+
+          <!-- 3. Boneka Beruang -->
+          <article class="product-card">
+            <div class="product-card__image-container">
+              <img src="assets/products/boneka-beruang-cokelat.webp" alt="Boneka beruang cokelat" class="product-card__image">
+            </div>
+            <div class="product-card__info">
+              <h3 class="product-card__title">Boneka Beruang</h3>
+              <span class="product-card__category">Boneka</span>
+              <span class="product-card__price">Rp 125.000</span>
+            </div>
+          </article>
+
+          <!-- 4. Boneka Panda Raksasa -->
+          <article class="product-card">
+            <span class="product-card__badge">Lucu</span>
+            <div class="product-card__image-container">
+              <img src="assets/products/boneka-panda.webp" alt="Boneka panda" class="product-card__image">
+            </div>
+            <div class="product-card__info">
+              <h3 class="product-card__title">Boneka Panda Raksasa</h3>
+              <span class="product-card__category">Boneka</span>
+              <span class="product-card__price">Rp 180.000</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+</body>
+</html>

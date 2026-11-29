@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Katalog Produk - ToyCore</title>
+  
+  <!-- Google Font: Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheet Utama Murni CSS -->
+  <link rel="stylesheet" href="style.css?v=20261127">
+</head>
+<body>
+
+  <!-- ======================================================================
+       NAVBAR (Navigasi Atas)
+       ====================================================================== -->
+  <header class="navbar">
+    <div class="navbar__container">
+      
+      <!-- Logo & Nama Toko -->
+      <a href="index.html" class="navbar__brand">
+        <div class="navbar__logo-box">
+          <img src="assets/logo.svg" alt="ToyCore Logo">
+        </div>
+        <span>ToyCore</span>
+      </a>
+
+      <!-- Menu Navigasi (Katalog Aktif dengan Garis Bawah) -->
+      <nav class="navbar__nav">
+        <ul class="navbar__links">
+          <li><a href="index.html" class="navbar__link">Beranda</a></li>
+          <li><a href="katalog.html" class="navbar__link navbar__link--active">Katalog</a></li>
+        </ul>
+        <a href="login.html" class="btn-login">LOGIN</a>
+      </nav>
+
+    </div>
+  </header>
+
+  <!-- ======================================================================
+       MAIN CONTENT CONTAINER
+       ====================================================================== -->
+  <main class="app-container">
+    <header class="catalog-page-header">
+      <h1 class="catalog-page-header__title">Katalog Produk</h1>
+      <p class="catalog-page-header__subtitle">Cari dan jelajahi koleksi mainan ToyCore.</p>
+    </header>
+
+    <section class="catalog-toolbar" aria-label="Cari dan filter produk">
+      <form action="katalog.html" method="get" class="search-form" role="search">
+        <div class="search-input-box">
+          <span class="search-input-box__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </span>
+          <input id="search-product-input" type="search" name="q" class="search-input-box__input" placeholder="Cari nama atau kategori mainan..." aria-label="Cari produk">
+          <button id="search-product-btn" type="button" class="search-submit-btn">Cari</button>
+        </div>
+      </form>
+
+      <div class="category-dropdown">
+        <button id="category-dropdown-trigger" type="button" class="category-dropdown__summary" aria-expanded="false" aria-controls="category-dropdown-menu">
+          <span id="category-dropdown-label">Kategori</span>
+          <span class="category-dropdown__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </span>
+        </button>
+        <div id="category-dropdown-menu" class="category-dropdown__menu">
+          <button type="button" class="category-dropdown__item category-dropdown-item active" data-category="all">Semua Kategori</button>
+          <button type="button" class="category-dropdown__item category-dropdown-item" data-category="lego">Lego</button>
+          <button type="button" class="category-dropdown__item category-dropdown-item" data-category="diecast">Diecast Mobil</button>
+          <button type="button" class="category-dropdown__item category-dropdown-item" data-category="puzzle">Edukasi &amp; Puzzle</button>
+          <button type="button" class="category-dropdown__item category-dropdown-item" data-category="boneka">Boneka</button>
+          <button type="button" class="category-dropdown__item category-dropdown-item" data-category="action-figure">Action Figure</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="catalog-results-bar">
+      <button id="btn-catalog-previous" type="button" class="btn-arrow-next btn-arrow-next--blue tombol-halaman-sebelumnya" aria-label="Buka halaman katalog sebelumnya" title="Halaman sebelumnya">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+      </button>
+      <p id="catalog-page-indicator" class="catalog-status-badge" aria-live="polite"></p>
+      <button id="btn-catalog-next" type="button" class="btn-arrow-next btn-arrow-next--blue" aria-label="Buka halaman katalog berikutnya" title="Lihat koleksi berikutnya">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+      </button>
+    </div>
+
+    <section class="catalog-grid-layout" aria-label="Daftar produk">
+      <div id="catalog-products-container"></div>
+    </section>
+  </main>
+
+  <script src="pos-produk-data.js?v=20261127-fix1-fix1-foto3"></script>
+  <script src="script.js?v=20261127"></script>
+
+</body>
+</html>

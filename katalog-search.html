@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hasil Pencarian Mainan - ToyCore (Murni HTML & CSS)</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css?v=20261127">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="navbar__container">
+      <a href="index.html" class="navbar__brand">
+        <div class="navbar__logo-box">
+          <img src="assets/logo.svg" alt="ToyCore Logo">
+        </div>
+        <span>ToyCore</span>
+      </a>
+
+      <nav class="navbar__nav">
+        <ul class="navbar__links">
+          <li><a href="index.html" class="navbar__link">Beranda</a></li>
+          <li><a href="katalog.html" class="navbar__link navbar__link--active">Katalog</a></li>
+        </ul>
+        <a href="login.html" class="btn-login">LOGIN</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="app-container">
+
+    <header class="catalog-page-header">
+      <h1 class="catalog-page-header__title">Hasil Pencarian Mainan</h1>
+      <p class="catalog-page-header__subtitle">Menampilkan koleksi mainan yang sesuai dengan pencarian Anda</p>
+    </header>
+
+    <div class="catalog-results-bar">
+      <button id="btn-catalog-previous" type="button" class="btn-arrow-next btn-arrow-next--blue tombol-halaman-sebelumnya" aria-label="Buka halaman katalog sebelumnya" title="Halaman sebelumnya">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+      </button>
+      <span id="catalog-page-indicator" class="catalog-status-badge" aria-live="polite">Hasil pencarian akan ditampilkan di sini.</span>
+      <button id="btn-catalog-next" type="button" class="btn-arrow-next btn-arrow-next--blue" aria-label="Buka halaman katalog berikutnya" title="Halaman berikutnya">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+      </button>
+    </div>
+    <p class="catalog-search-back"><a href="katalog.html">← Tampilkan Semua Mainan</a></p>
+
+    <!-- TOOLBAR SEARCH -->
+    <section class="catalog-toolbar">
+      <form action="katalog-search.html" method="GET" class="search-form">
+        <div class="search-input-box">
+          <span class="search-input-box__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </span>
+          <input id="search-product-input" type="search" name="q" class="search-input-box__input" placeholder="Cari mainan lainnya..." aria-label="Cari mainan">
+          <button id="search-product-btn" type="submit" class="search-submit-btn">Cari</button>
+        </div>
+      </form>
+
+      <details class="category-dropdown">
+        <summary class="category-dropdown__summary">
+          <span>Kategori</span>
+          <span class="category-dropdown__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </span>
+        </summary>
+        <div class="category-dropdown__menu">
+          <a href="katalog.html" class="category-dropdown__item">Semua Kategori</a>
+          <a href="katalog.html?cat=lego" class="category-dropdown__item">Lego</a>
+          <a href="katalog.html?cat=diecast" class="category-dropdown__item">Diecast Mobil</a>
+          <a href="katalog.html?cat=puzzle" class="category-dropdown__item">Edukasi &amp; Puzzle</a>
+          <a href="katalog.html?cat=boneka" class="category-dropdown__item">Boneka</a>
+          <a href="katalog.html?cat=action-figure" class="category-dropdown__item">Action Figure</a>
+        </div>
+      </details>
+    </section>
+
+    <!-- Kartu hasil dibuat dari daftar produk oleh script.js. -->
+    <section class="catalog-grid-layout" aria-label="Hasil pencarian produk">
+      <div id="catalog-products-container"></div>
+    </section>
+
+  </main>
+
+  <script src="pos-produk-data.js?v=20261127-fix1-fix1-foto3"></script>
+  <script src="script.js?v=20261127"></script>
+</body>
+</html>
