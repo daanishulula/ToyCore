@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ToyCore - Toko Mainan Terlengkap & Terpercaya</title>
+  
+  <!-- Google Font: Plus Jakarta Sans (Murni CSS) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ======================================================================
+       NAVBAR (Navigasi Atas)
+       ====================================================================== -->
+  <header class="navbar">
+    <div class="navbar__container">
+      
+      <!-- Logo & Nama Toko -->
+      <a href="index.html" class="navbar__brand">
+        <div class="navbar__logo-box">
+          <img src="assets/logo.svg" alt="ToyCore Logo">
+        </div>
+        <span>ToyCore</span>
+      </a>
+
+      <!-- Menu Navigasi & Tombol Login -->
+      <nav class="navbar__nav">
+        <ul class="navbar__links">
+          <li><a href="index.html" class="navbar__link">Beranda</a></li>
+          <li><a href="katalog.html" class="navbar__link">Katalog</a></li>
+        </ul>
+        <a href="login.html" class="btn-login">LOGIN</a>
+      </nav>
+
+    </div>
+  </header>
+
+  <!-- ======================================================================
+       MAIN CONTENT CONTAINER
+       ====================================================================== -->
+  <main class="app-container">
+
+    <!-- Hero banner baru dengan pencarian katalog langsung. -->
+    <section class="hero-banner hero-banner--home">
+      <div class="hero-banner__content">
+        <span class="hero-banner__eyebrow">KOLEKSI MAINAN TOYCORE</span>
+        <h1 class="hero-banner__title">Temukan Mainan<br>Favoritmu!</h1>
+        <p class="hero-banner__description">Cari mainan seru untuk dimainkan, dikoleksi, atau dijadikan hadiah.</p>
+
+        <form action="katalog.html" method="get" class="home-search-form" role="search">
+          <label for="pencarian-beranda" class="home-search-field">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.35-4.35"></path>
+            </svg>
+            <input id="pencarian-beranda" name="q" type="search" placeholder="Cari Lego, diecast, boneka..." aria-label="Cari mainan di katalog">
+          </label>
+          <button type="submit" class="home-search-button">Cari</button>
+        </form>
+
+        <a href="katalog.html" class="btn-cta">
+          <span>Jelajahi Katalog</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </a>
+      </div>
+
+
+    </section>
+
+    <!-- SECTION: PRODUK UNGGULAN -->
+    <section class="section-block">
+      <h2 class="section-title">Produk Unggulan</h2>
+
+      <div class="product-slider-row">
+        <!-- Daftar Produk Slider -->
+        <div class="product-slider-list">
+          
+          <!-- Kartu Produk 1: Lego Mecha Robot -->
+          <article class="product-card">
+            <span class="product-card__badge">Populer</span>
+            <div class="product-card__image-container">
+              <img src="assets/products/lego-mecha-robot.webp" alt="LEGO NINJAGO Lloyd's Titan Mech" class="product-card__image">
+            </div>
+            <div class="product-card__info">
+              <h3 class="product-card__title">Lego Mecha Robot</h3>
+              <span class="product-card__category">Lego</span>
+              <span class="product-card__price">Rp 300.000</span>
+            </div>
+          </article>
+
+          <!-- Kartu Produk 2: Koleksi Diecast Mobil -->
+          <article class="product-card">
+            <div class="product-card__image-container">
+              <img src="assets/products/diecast-huracan.webp" alt="Diecast Lamborghini Huracán" class="product-card__image">
+            </div>
+            <div class="product-card__info">
+              <h3 class="product-card__title">Koleksi Diecast Mobil</h3>
+              <span class="product-card__category">Diecast Mobil</span>
+              <span class="product-card__price">Rp 120.000</span>
+            </div>   
+          </article>
+
+          <!-- Kartu Produk 3: Puzzle Kayu Edukasi -->
+          <article class="product-card">
+            <div class="product-card__image-container">
+              <img src="assets/products/wooden-shape-puzzle.webp" alt="Puzzle bentuk dari kayu" class="product-card__image">
+            </div>
+            <div class="product-card__info">
+              <h3 class="product-card__title">Puzzle</h3>
+              <span class="product-card__category">Edukasi &amp; Puzzle</span>
+              <span class="product-card__price">Rp 25.000</span>
+            </div>
+          </article>
+
+          <!-- Kartu Produk 4: Boneka Beruang -->
+          <article class="product-card">
+            <div class="product-card__image-container">
+              <img src="assets/products/boneka-beruang-cokelat.webp" alt="Boneka beruang cokelat" class="product-card__image">
+            </div>
+            <div class="product-card__info">
+              <h3 class="product-card__title">Boneka Beruang</h3>
+              <span class="product-card__category">Boneka</span>
+              <span class="product-card__price">Rp 125.000</span>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Tombol Panah Menuju Katalog -->
+        <a href="katalog.html" class="btn-arrow-next" aria-label="Lihat Semua Mainan di Katalog">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <polyline points="14 6 20 12 14 18"></polyline>
+          </svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- SECTION: KATEGORI (Masing-masing mengarah ke halaman web kategori) -->
+    <section class="section-block">
+      <h2 class="section-title">Kategori</h2>
+
+      <div class="category-group">
+        <a href="katalog.html?cat=lego" class="category-pill-btn">Lego</a>
+        <a href="katalog.html?cat=diecast" class="category-pill-btn">Diecast Mobil</a>
+        <a href="katalog.html?cat=puzzle" class="category-pill-btn">Edukasi &amp; Puzzle</a>
+        <a href="katalog.html?cat=boneka" class="category-pill-btn">Boneka</a>
+      </div>
+    </section>
+
+  </main>
+
+</body>
+</html>

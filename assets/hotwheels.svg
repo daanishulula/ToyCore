@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 140" fill="none">
+  <rect width="160" height="140" rx="8" fill="#F8FAFC"/>
+  <!-- Monster Truck Body -->
+  <g transform="translate(20, 20)">
+    <!-- Shock absorbers & suspension -->
+    <line x1="38" y1="50" x2="38" y2="72" stroke="#64748B" stroke-width="4" stroke-linecap="round"/>
+    <line x1="88" y1="50" x2="88" y2="72" stroke="#64748B" stroke-width="4" stroke-linecap="round"/>
+    <!-- Chassis -->
+    <rect x="25" y="42" width="76" height="14" rx="3" fill="#1E293B"/>
+    <!-- Truck Cabin & Flame Decal -->
+    <path d="M15 36C20 20 35 12 55 12H80L98 26C104 31 106 38 102 42H14C12 42 12 38 15 36Z" fill="#2563EB"/>
+    <path d="M40 16H66L74 26H35L40 16Z" fill="#93C5FD"/>
+    <path d="M22 36C35 28 45 42 65 32C55 42 75 36 85 42H20L22 36Z" fill="#F97316"/>
+    <!-- Giant Monster Wheels -->
+    <circle cx="34" cy="74" r="18" fill="#0F172A"/>
+    <circle cx="34" cy="74" r="9" fill="#FACC15"/>
+    <circle cx="34" cy="74" r="4" fill="#0F172A"/>
+    <circle cx="92" cy="74" r="18" fill="#0F172A"/>
+    <circle cx="92" cy="74" r="9" fill="#FACC15"/>
+    <circle cx="92" cy="74" r="4" fill="#0F172A"/>
+  </g>
+</svg>
